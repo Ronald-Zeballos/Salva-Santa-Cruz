@@ -27,6 +27,47 @@ En ese modo alternativo:
 - Frontend: `http://localhost:5176`
 - Backend: `http://localhost:3002`
 
+## Correr dos salas separadas
+
+Puedes correr dos salas independientes usando el mismo proyecto. Cada sala tiene su propio backend en memoria, así que equipos, tiempos y ranking no se mezclan.
+
+Terminal 1:
+
+```bash
+npm run dev:sala1
+```
+
+Sala 1:
+
+- Frontend: `http://localhost:5181`
+- Backend: `http://localhost:3011`
+- Play: `http://localhost:5181/play`
+- Host: `http://localhost:5181/host`
+- Screen: `http://localhost:5181/screen`
+
+Terminal 2:
+
+```bash
+npm run dev:sala2
+```
+
+Sala 2:
+
+- Frontend: `http://localhost:5182`
+- Backend: `http://localhost:3012`
+- Play: `http://localhost:5182/play`
+- Host: `http://localhost:5182/host`
+- Screen: `http://localhost:5182/screen`
+
+Aliases disponibles:
+
+```bash
+npm run dev:alt1
+npm run dev:alt2
+```
+
+Para entrar desde celulares en la misma red, cambia `localhost` por la IP de la computadora host, por ejemplo `http://192.168.0.13:5181/play`.
+
 Rutas:
 
 - `http://localhost:5175/play`: pantalla de equipos.
